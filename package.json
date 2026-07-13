@@ -1,0 +1,41 @@
+{
+  "name": "testdelta",
+  "version": "0.1.0",
+  "description": "Prove that changed tests fail before a patch and pass after it.",
+  "type": "module",
+  "bin": {
+    "testdelta": "dist/src/cli.js"
+  },
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"dist/tests/**/*.test.js\"",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "testing",
+    "regression",
+    "tdd",
+    "git",
+    "ci",
+    "coding-agents",
+    "fail-to-pass"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}

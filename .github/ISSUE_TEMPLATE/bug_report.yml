@@ -1,0 +1,26 @@
+name: Bug report
+description: Report an incorrect verdict or tool failure
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Provide a minimal repository or exact commands.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: TestDelta version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: OS, Node, and Git versions
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
