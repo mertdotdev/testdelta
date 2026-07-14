@@ -17,7 +17,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "tsc -p tsconfig.json --noEmit",
-    "test": "npm run build && node --test \"dist/tests/**/*.test.js\"",
+    "test": "npm run build && node --test dist/tests/patterns.test.js dist/tests/report.test.js dist/tests/verify.integration.test.js",
     "demo": "npm run build && node scripts/demo.mjs",
     "prepublishOnly": "npm test"
   },
