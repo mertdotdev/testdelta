@@ -11,6 +11,8 @@ changed tests + head code  -> must pass
 
 If both runs pass, the test is green but does not prove the patch. That distinction matters when tests are generated quickly, written after the implementation, or produced by a coding agent optimizing for a green CI signal.
 
+![testdelta in 20 seconds](docs/testdelta-promo.gif)
+
 ```console
 $ npx testdelta verify --base main --command "node --test {tests}"
 
