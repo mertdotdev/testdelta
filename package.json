@@ -1,6 +1,6 @@
 {
   "name": "testdelta",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Prove that changed tests fail before a patch and pass after it.",
   "type": "module",
   "bin": {
